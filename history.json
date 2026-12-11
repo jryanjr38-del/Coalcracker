@@ -1781,6 +1781,15 @@
      "manager": "Alberto Ruiz"
     },
     {
+     "key": "dirty_south",
+     "name": "Dirty South",
+     "year": 2026,
+     "value": 10,
+     "src": "sleeper",
+     "current_name": "Dirty South",
+     "manager": "Erik Marnell"
+    },
+    {
      "key": "bird_gang",
      "name": "Bird Gang",
      "year": 2023,
