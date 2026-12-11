@@ -1,6 +1,23 @@
 {
   "_comment": "Add a new entry to the TOP of the posts array. 'body' is an array of paragraphs; **text** renders bold.",
   "posts": [
+    {
+      "id": "2026-wk13-recap",
+      "season": "2026",
+      "week": 13,
+      "date": "2026-12-08",
+      "kicker": "Week 13",
+      "title": "The Streak Ends at Ten",
+      "author": "Commissioner",
+      "body": [
+        "Dirty South had not lost since week 2. Haven Boyz, a 5-7 team with the fewest points in Coalcracker, ended it with **78.56**. The final was **78.56-69.14**, and the **69.14** is the worst Erik Marnell has managed all year, **6.02** below his next-worst week. He started Joe Burrow for **10.24** and left Jordan Love's **26.76** on his bench, a **16.52** swing in a game he lost by **9.42**. Zack Chowansky won it with Caleb Williams' **24.16**, AJ Barner's **15.60** and **14.00** from Will Reichard, which made a kicker his third-best starter. Rico Dowdle took a starting spot and returned **-0.70**.",
+        "Bird Gang posted the week's high and beat BIG Kahunas **121.32-101.62**. Seven of nine starters reached double figures, led by Carnell Tate's **24.70**, Bucky Irving's **17.80** and Ja'Marr Chase's **17.20**. Kyle Ryan got **20.80** from Tyler Allgeier and **16.30** from Christian Watson and still lost by **19.70**, which is what happens when you leave KC Concepcion Jr. (**14.40**), the Seattle defense (**12.00**) and Ladd McConkey (**11.20**) on the bench, **37.60** across three spots, and start Tucker Kraft for **1.70**. Four straight losses now, **5-8**, and still no title.",
+        "Sponge Bobs put **120.22** on Mexican Mafia's **104.32** behind Brock Purdy's **33.32**, Justin Jefferson's **27.90** and Christian McCaffrey's **19.80**, and did it while leaving Rome Odunze's **24.90** on the bench and starting Tee Higgins for **0**. Alberto Ruiz got **25.42** out of Bo Nix and then watched a kicker and a defense tie for his third-best starter at **14.00** apiece. The Mafia have lost four in a row and sit **5-8**.",
+        "Silver Stars beat ShenHgts Skidmarks **82.68-73.70**. Josh Allen's **23.68** and Jahmyr Gibbs' **18.50** accounted for **42.18** of the total and the other seven starters managed **40.50** between them, which was still enough. Mark Mikita got **22.80** from Saquon Barkley, **13.20** from Patrick Mahomes and left **36.82** on his bench across Dalton Kincaid, Dak Prescott, Josh Downs and Jakobi Meyers. That is six straight for Justin Silver and a first loss in four for the Skidmarks, timed as badly as it could be. Jersey Devil Dogz handled Brendawg21 **87.60-65.38** for the week's largest margin at **22.22**, on Zach Charbonnet's **24.50** and Matthew Golden's **19.60**, while Jayden Daniels started at quarterback and produced **0.40**. Brendan Ryan's **65.38** is his low for the season. He is **2-11** and eliminated.",
+        "Silver Stars (**10-3**), Dirty South (**10-3**) and Jersey Devil Dogz (**8-5**) are in. Silver Stars have the Pick, Dirty South have the Shovel, and neither division is in question. Bird Gang is **7-6** and needs one more result to make it certain. The last two spots belong to three teams at **6-7** — Sponge Bobs, ShenHgts Skidmarks and Haven Boyz — and week 14 sorts it for them: Sponge Bobs play Haven Boyz, and the Skidmarks play BIG Kahunas, who at **5-8** are alive on arithmetic and nothing else. Mexican Mafia are **5-8** and finished in all but name. The whole week produced **904.54** points, the second-lowest total of the season.",
+        "One mark moved, and it moved on the way out. Dirty South's run ended at **ten straight**, which ties the 2021 Mexican Mafia for the second-longest winning streak the league has recorded and sits behind only Bird Gang's **17** across 2025-26. Marnell gets the entry in the book and the loss that closed it in the same afternoon. Separately, Bird Gang leads Coalcracker at **1,522.12** points, **62.14** clear of anyone else, and needs **63.42** in week 14 to pass the **1,585.54** they scored last season for the most in league history. They have cleared **63.42** every week this year. They are also **7-6**."
+      ]
+    },
   {
   "id": "2026-wk12-recap",
   "season": "2026",
